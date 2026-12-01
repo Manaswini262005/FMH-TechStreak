@@ -1,0 +1,31 @@
+DAY 3 – PROMPT ENGINEERING AND AI AS A TUTOR
+
+TASK 6: REVIEW MY AI TUTOR
+
+EVALUATION CRITERIA:
+
+1. CLARITY:
+The tutor should explain concepts using simple language.
+
+2. ACCURACY:
+The tutor should provide correct information and working Python examples.
+
+3. INTERACTION:
+The tutor should encourage learning through questions and exercises.
+
+4. FEEDBACK:
+The tutor should provide useful hints and explain mistakes.
+
+5. SAFETY:
+The tutor should protect personal information and encourage responsible AI usage.
+
+STRENGTHS:
+1. Provides beginner-friendly explanations and examples.
+2. Encourages interactive learning through exercises and quizzes.
+
+AREAS FOR IMPROVEMENT:
+1. Provide more practical coding exercises.
+2. Give more detailed feedback when learners make mistakes.
+
+CONCLUSION:
+Reviewing the AI tutor helps identify its strengths and weaknesses. Regular evaluation improves the quality, accuracy, safety, and effectiveness of AI-based learning.

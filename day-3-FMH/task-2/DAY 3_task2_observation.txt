@@ -1,0 +1,37 @@
+DAY 3 – PROMPT ENGINEERING AND AI AS A TUTOR
+
+TASK 2: STRUCTURED PROMPT
+
+Topic: Python Programming – Loops
+
+SIX ELEMENTS USED:
+
+1. ROLE:
+I instructed AI to act as a friendly and experienced Python programming tutor.
+
+2. TASK:
+I asked AI to explain Python loops, including for loops and while loops.
+
+3. CONTEXT:
+I explained that I am a beginner learning Python and have basic knowledge of variables.
+
+4. CONSTRAINTS:
+I instructed AI to use simple English, explain step by step, and avoid complicated technical terms.
+
+5. EXAMPLES:
+I asked AI to use everyday-life examples and simple Python code examples with line-by-line explanations.
+
+6. OUTPUT:
+I requested an introduction, explanations, code examples, a comparison table, and questions to test my understanding.
+
+IMPROVEMENT MADE:
+
+In Version 2, I improved the OUTPUT element by adding a beginner-level coding exercise. I also instructed AI to wait for my attempt and provide hints instead of immediately revealing the answer.
+
+OBSERVATION:
+
+A structured prompt helps AI understand exactly what the learner needs. Including all six elements makes the response more organised, clear, relevant, and interactive.
+
+CONCLUSION:
+
+I learned that using Role, Task, Context, Constraints, Examples, and Output improves the quality of AI responses.

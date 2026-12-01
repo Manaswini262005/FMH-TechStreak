@@ -1,0 +1,24 @@
+DAY 3 – PROMPT ENGINEERING AND AI AS A TUTOR
+
+TASK 3: PROMPT IMPROVEMENT LAB
+
+BASIC PROMPT:
+"Give me a study plan."
+
+IMPROVED PROMPT:
+I asked AI to act as an experienced study planner and create a 7-day examination preparation plan with daily schedules, breaks, revision, and practice questions.
+
+REFINED PROMPT:
+I further improved the prompt by specifying that I could study for 4 hours per day. I also requested time slots, self-assessment, and prioritisation of difficult topics.
+
+OBSERVATIONS:
+
+1. The basic prompt produced a general response because it did not provide enough information.
+
+2. The improved prompt gave a more organised study plan by specifying the duration and activities.
+
+3. The refined prompt produced a more specific plan by including daily study hours, time slots, breaks, revision, and self-assessment.
+
+CONCLUSION:
+
+I learned that adding more details, context, and constraints helps AI generate more accurate and useful responses.

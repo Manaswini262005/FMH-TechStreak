@@ -1,0 +1,35 @@
+Day3_Task1_Observations.txt
+
+DAY 3 – PROMPT ENGINEERING AND AI AS A TUTOR
+
+TASK 1: WEAK PROMPT VS IMPROVED PROMPT
+
+Weak Prompt:
+"Teach me Python."
+
+Improved Prompt:
+"Act as a Python beginner developer and a patient, beginner-level Python tutor.
+
+Teach me what a variable is using simple language and one everyday analogy.
+
+Show two short Python code examples and explain each line.
+
+Then ask me three questions to test my understanding.
+
+Do not give me the answers until I attempt the questions.
+
+Make the explanation easy to understand for someone with no previous programming experience."
+
+THREE OBSERVATIONS:
+
+1. Clarity:
+The improved prompt clearly explains what I want to learn. It specifies the topic as Python variables instead of asking for a general Python lesson.
+
+2. Examples:
+The improved prompt requests two short Python code examples and an everyday analogy. This makes the explanation easier to understand.
+
+3. Interaction:
+The improved prompt asks three questions to test my understanding. It encourages active learning instead of simply reading the explanation.
+
+CONCLUSION:
+A clear and detailed prompt helps AI provide more relevant, structured, and useful answers. Adding a role, specific task, examples, and instructions improves the quality of the response.

@@ -1,0 +1,27 @@
+DAY 3 – PROMPT ENGINEERING AND AI AS A TUTOR
+
+TASK 4: CREATE AN AI TUTOR
+
+SUBJECT: PYTHON PROGRAMMING
+
+OBJECTIVE:
+To create an AI tutor that teaches Python programming to beginners through simple explanations, examples, exercises, and quizzes.
+
+FEATURES OF MY AI TUTOR:
+
+1. It explains Python concepts using simple language.
+2. It provides everyday-life examples.
+3. It explains code line by line.
+4. It asks questions to check understanding.
+5. It provides practice exercises.
+6. It gives hints when the learner makes mistakes.
+7. It gradually increases the difficulty level.
+8. It encourages responsible and safe learning.
+
+OBSERVATION:
+
+The AI tutor provided beginner-friendly explanations and helped me understand Python variables. It also supported interactive learning through questions and practice exercises.
+
+CONCLUSION:
+
+I learned how to create an AI tutor using a structured prompt. A well-designed AI tutor can support personalised learning, improve understanding, and encourage independent problem-solving.

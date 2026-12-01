@@ -1,0 +1,28 @@
+DAY 3 – PROMPT ENGINEERING AND AI AS A TUTOR
+
+TASK 5: MINI LESSON ACTIVITIES
+
+TOPIC: PYTHON DATA TYPES
+
+ACTIVITIES COMPLETED:
+
+1. EXPLAIN:
+AI explained Python data types using simple language.
+
+2. EXAMPLE:
+AI provided examples of integers, floats, strings, and boolean values.
+
+3. PRACTICE:
+I received beginner-level exercises to test my knowledge.
+
+4. HINT:
+AI provided hints to help me understand mistakes instead of directly giving answers.
+
+5. QUIZ:
+I used multiple-choice questions to test my understanding.
+
+OBSERVATION:
+The mini lesson helped me understand Python data types through explanations, examples, exercises, hints, and quizzes.
+
+CONCLUSION:
+Interactive learning activities make AI tutoring more effective and help beginners improve their understanding.
